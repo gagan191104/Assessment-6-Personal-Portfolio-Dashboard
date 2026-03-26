@@ -1,0 +1,10 @@
+This Personal Portfolio Dashboard is a React SPA with 5 pages 
+using React Router. It uses reusable components (ProjectCard, 
+StatsCard, Navbar, Footer) with props for data passing. 
+
+Hooks used: useState (forms, filters), useEffect (timer, localStorage), 
+useContext (dark/light theme), useRef (form reference). 
+
+Advanced features: React Suspense with lazy loading for code splitting, 
+React Portals for modal rendering, HOC (withAnimation) for page 
+animations, and CSS Modules for scoped styling with responsive design.

@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/Assessment-6-Personal-Portfolio-Dashboard/static/css/main.ca10d5b9.css",
+    "main.js": "/Assessment-6-Personal-Portfolio-Dashboard/static/js/main.bb4d919d.js",
+    "static/css/427.59717d9d.chunk.css": "/Assessment-6-Personal-Portfolio-Dashboard/static/css/427.59717d9d.chunk.css",
+    "static/js/427.a13643fe.chunk.js": "/Assessment-6-Personal-Portfolio-Dashboard/static/js/427.a13643fe.chunk.js",
+    "static/css/629.efa1171d.chunk.css": "/Assessment-6-Personal-Portfolio-Dashboard/static/css/629.efa1171d.chunk.css",
+    "static/js/629.38a3a8ae.chunk.js": "/Assessment-6-Personal-Portfolio-Dashboard/static/js/629.38a3a8ae.chunk.js",
+    "static/css/162.a9ee4629.chunk.css": "/Assessment-6-Personal-Portfolio-Dashboard/static/css/162.a9ee4629.chunk.css",
+    "static/js/162.f5a6abd4.chunk.js": "/Assessment-6-Personal-Portfolio-Dashboard/static/js/162.f5a6abd4.chunk.js",
+    "static/css/48.d0e67d0e.chunk.css": "/Assessment-6-Personal-Portfolio-Dashboard/static/css/48.d0e67d0e.chunk.css",
+    "static/js/48.82786d2c.chunk.js": "/Assessment-6-Personal-Portfolio-Dashboard/static/js/48.82786d2c.chunk.js",
+    "static/css/872.40f596d3.chunk.css": "/Assessment-6-Personal-Portfolio-Dashboard/static/css/872.40f596d3.chunk.css",
+    "static/js/872.95e1105a.chunk.js": "/Assessment-6-Personal-Portfolio-Dashboard/static/js/872.95e1105a.chunk.js",
+    "index.html": "/Assessment-6-Personal-Portfolio-Dashboard/index.html",
+    "main.ca10d5b9.css.map": "/Assessment-6-Personal-Portfolio-Dashboard/static/css/main.ca10d5b9.css.map",
+    "main.bb4d919d.js.map": "/Assessment-6-Personal-Portfolio-Dashboard/static/js/main.bb4d919d.js.map",
+    "427.59717d9d.chunk.css.map": "/Assessment-6-Personal-Portfolio-Dashboard/static/css/427.59717d9d.chunk.css.map",
+    "427.a13643fe.chunk.js.map": "/Assessment-6-Personal-Portfolio-Dashboard/static/js/427.a13643fe.chunk.js.map",
+    "629.efa1171d.chunk.css.map": "/Assessment-6-Personal-Portfolio-Dashboard/static/css/629.efa1171d.chunk.css.map",
+    "629.38a3a8ae.chunk.js.map": "/Assessment-6-Personal-Portfolio-Dashboard/static/js/629.38a3a8ae.chunk.js.map",
+    "162.a9ee4629.chunk.css.map": "/Assessment-6-Personal-Portfolio-Dashboard/static/css/162.a9ee4629.chunk.css.map",
+    "162.f5a6abd4.chunk.js.map": "/Assessment-6-Personal-Portfolio-Dashboard/static/js/162.f5a6abd4.chunk.js.map",
+    "48.d0e67d0e.chunk.css.map": "/Assessment-6-Personal-Portfolio-Dashboard/static/css/48.d0e67d0e.chunk.css.map",
+    "48.82786d2c.chunk.js.map": "/Assessment-6-Personal-Portfolio-Dashboard/static/js/48.82786d2c.chunk.js.map",
+    "872.40f596d3.chunk.css.map": "/Assessment-6-Personal-Portfolio-Dashboard/static/css/872.40f596d3.chunk.css.map",
+    "872.95e1105a.chunk.js.map": "/Assessment-6-Personal-Portfolio-Dashboard/static/js/872.95e1105a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ca10d5b9.css",
+    "static/js/main.bb4d919d.js"
+  ]
+}

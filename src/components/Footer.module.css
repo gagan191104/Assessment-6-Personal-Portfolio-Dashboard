@@ -1,0 +1,56 @@
+.footer {
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  padding: 40px 24px;
+  margin-top: 60px;
+  transition: all 0.3s ease;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.left h3 {
+  color: var(--primary);
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.left p {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.center p {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.right {
+  display: flex;
+  gap: 20px;
+}
+
+.right a {
+  color: var(--text-secondary);
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.right a:hover {
+  color: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+}

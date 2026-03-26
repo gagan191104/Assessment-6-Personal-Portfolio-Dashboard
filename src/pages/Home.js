@@ -5,7 +5,7 @@ import withAnimation from "../hoc/withAnimation";
 import styles from "./Home.module.css";
 
 function Home() {
-  // eslint-disable-next-lineconst { darkMode } = useContext(ThemeContext);
+  eslint-disable-next-lineconst { darkMode } = useContext(ThemeContext);
 
   return (
     <div className={styles.home}>
